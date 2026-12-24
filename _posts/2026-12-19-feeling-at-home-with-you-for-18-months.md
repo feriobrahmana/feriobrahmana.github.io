@@ -34,6 +34,10 @@ I loveee youu so so muchhh sayangnaaa 😍😍🧡🧡🥰🥰😘😘
 
 Dan tentu saja tidak akan selesai sesingkat ini…
 
+Sebelum lanjut, buka kado Natal kam dulu yaa sayangna!
+
+[Redeem your Christmas gift!!](https://claude.ai/artifact/HrApoqpYkMVtqQStuuvWxb)
+
 Tulisan rio akan ditutup sama slide interaktif ini, please buka sayangna!
 
 [A Special Love Letter for Cindy](https://claude.ai/artifact/Ky7SUuvaurRyxY1zH2EXUh)
